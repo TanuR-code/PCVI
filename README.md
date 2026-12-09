@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3.14+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Architecture](https://img.shields.io/badge/Arquitectura-MVC%20%2B%20Repository-2ea44f?style=for-the-badge)
+![Status](https://img.shields.io/badge/Estado-Completado-success?style=for-the-badge)
+
 Sistema de escritorio desarrollado en **Python** para la administración integral de una tienda de **abarrotes**. Permite gestionar el catálogo de productos, controlar existencias en tiempo real y registrar operaciones de compra-venta de forma rápida y organizada.
 
 > 📅 **Tiempo de desarrollo:** 2 meses (diseño de base de datos, arquitectura de software, lógica de negocio e interfaz de usuario).
